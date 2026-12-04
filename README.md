@@ -27,8 +27,12 @@ Desenvolvedor focado em criar soluções práticas, bem estruturadas e em consta
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=OtavioRodrrigues365&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OtavioRodrrigues365&layout=compact&langs_count=8&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas" />
+<img src="https://streak-stats.demolab.com?user=OtavioRodrrigues365&theme=tokyonight&locale=pt_BR&hide_border=true" alt="Sequência de Contribuições" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OtavioRodrrigues365&theme=tokyonight" alt="Estatísticas do GitHub" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=OtavioRodrrigues365&theme=tokyonight" alt="Linguagens mais usadas" />
 
 </div>
 
@@ -38,6 +42,6 @@ Desenvolvedor focado em criar soluções práticas, bem estruturadas e em consta
 
 <div align="center">
 
-[![Gráfico de Atividade](https://github-readme-activity-graph.vercel.app/graph?username=OtavioRodrrigues365&theme=tokyo-night&hide_border=true&area=true)](https://github.com/OtavioRodrrigues365)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OtavioRodrrigues365&theme=tokyonight" alt="Atividade de Commits ao Longo dos Meses" />
 
 </div>
