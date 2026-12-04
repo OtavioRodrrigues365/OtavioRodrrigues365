@@ -40,6 +40,6 @@ Desenvolvedor focado em criar soluções práticas, bem estruturadas e em consta
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OtavioRodrrigues365&theme=tokyonight" alt="Atividade de Commits ao Longo dos Meses" />
+<img src="https://ghchart.rshah.org/OtavioRodrrigues365" alt="Grade de Commits no GitHub" />
 
 </div>
