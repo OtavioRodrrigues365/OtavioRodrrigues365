@@ -19,8 +19,6 @@ Desenvolvedor focado em criar soluções práticas, bem estruturadas e em consta
 
 </div>
 
-> *Você pode editar a lista acima trocando ou adicionando ícones na URL do `skillicons.dev`.*
-
 ---
 
 ## 📊 Estatísticas no GitHub
