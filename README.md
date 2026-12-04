@@ -40,6 +40,6 @@ Desenvolvedor focado em criar soluções práticas, bem estruturadas e em consta
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/OtavioRodrrigues365" alt="Grade de Commits no GitHub" />
+<img src="https://ghchart.rshah.org/39d353/OtavioRodrrigues365" alt="Grade de Commits no GitHub" />
 
 </div>
